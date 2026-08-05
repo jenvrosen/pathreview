@@ -55,7 +55,7 @@ None blocking. Side discovery: the *existing* Redis dependency check in `health.
 
 ### Check-in 2 (end of week)
 
-**PR link:** https://github.com/ascherj/pathreview/pull/939
+**PR link:** https://github.com/ascherj/pathreview/pull/941
 
 **Branch:** `fix/68-health-check-safety-event-count`
 
